@@ -4,13 +4,13 @@ export const PROFILE = {
   roles: ["Backend Engineer", "AI Engineer", "Integration Specialist", "React Developer"],
   location: "India",
   experience: "2+ Years",
-  email: "animegoku1010@gmail.com",
+  email: "amnbist09@gmail.com",
   resume: "/Aman-Singh-Bisht-Resume.pdf",
   bio: "I build scalable backend systems, complex API integrations, automation systems, and AI-powered products. I love turning hard engineering problems into products that scale.",
   socials: {
     github: "https://github.com/AmanFonix",
     linkedin: "https://www.linkedin.com/in/aman-singh-bisht-b2b179253/",
-    email: "mailto:animegoku1010@gmail.com",
+    email: "mailto:amnbist09@gmail.com",
   },
 };
 
